@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duskwater Angler — a sunset fishing day</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ffb347'/%3E%3Cpath d='M5 18 Q12 10 22 14 L27 10 L26 18 L27 26 L22 22 Q12 26 5 18Z' fill='%235b2a6e'/%3E%3Ccircle cx='10' cy='16' r='1.8' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0a1622;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
